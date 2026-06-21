@@ -1,0 +1,86 @@
+.col{
+    display: none;
+}
+@media screen and (max-width:500px) {
+.col{
+   z-index:9999;
+   width:100%;
+   box-sizing: border-box;
+   height:10vh;
+   display: block;
+   position: fixed;
+   bottom: 0;
+   left: 0;
+   right: 0;
+   padding-bottom:0px;
+   margin-top: 0;
+   background: rgb(222, 224, 230);
+   
+}
+.row{
+ display: flex;
+    justify-content: space-around;
+}
+.home{font-size: 30px;}
+.service{font-size: 30px;}
+.book{font-size: 30px;
+    width: 60px;
+    height: 60px;
+     position: relative;
+     bottom: 20px;    
+    margin-bottom: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+       background: rgb(222, 224, 230);
+    
+}
+.wait{font-size: 30px;
+}
+.contact{font-size: 30px;}
+.home:hover{
+    color:blue;
+    border-top: 2px solid blue;
+}    
+.service:hover{
+    color:blue;
+    border-top: 2px solid blue;
+}
+.book:hover{
+    color:blue;
+    border-top: 2px solid blue;
+}    
+.wait:hover{
+    color:blue;
+    border-top: 2px solid blue;
+}    
+.contact:hover{
+    color:blue;
+    border-top: 2px solid blue;
+}   
+.home p{
+    font-size: 10px;
+    color: blue;
+} 
+.service p{
+     font-size: 10px;
+    color: blue;
+    
+}       
+.book  p{
+     font-size: 10px;
+    color: blue;
+    
+}   
+.wait p{
+     font-size: 10px;
+    color: blue;
+    
+}   
+.contact p{
+     font-size: 10px;
+    color: blue;
+    
+}               
+}

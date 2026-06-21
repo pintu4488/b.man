@@ -1,0 +1,56 @@
+.header{
+    width: 80%;
+    margin: auto;
+    margin-top: 50px;
+}
+.welcome{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.welcome h1{
+    margin-bottom: 20px;
+    font-size: 30px;
+    color: blue;
+    font-weight: bolder;
+}
+
+.main_col{
+
+    width: 90%;
+    margin: auto;
+    margin-top: 50px;
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.profile{
+    flex-basis: 20%;
+}
+.profile img{
+    object-fit: cover;
+}
+.profile_contant{
+    flex-basis: 75%;
+
+}
+@media screen and (max-width:700px) {
+    .profile img{
+        flex-basis: 100%;
+
+    }
+    .profile_contant{
+        flex-basis: 100%;
+    }
+    .main_col{
+    justify-content: space-around;
+    
+}
+.welcome h1{
+    font-size: 15px;
+    
+}
+}
